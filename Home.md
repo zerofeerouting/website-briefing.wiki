@@ -2,7 +2,7 @@
 
 We're asking for a design for our website at https://zerofeerouting.com
 
-Deliverable should be `InDesign` or `Photoshop`. 
+Deliverable should be `InDesign`, `Photoshop` or comparable (as long as an HTML developer can use it). It's not necessary to do a responsive view, the developer will be able to extrapolate the smartphone/tablet viewport from the desktop design.
 
 If you want to deliver completed HTML/CSS you can offer this too.
 
