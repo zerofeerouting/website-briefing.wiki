@@ -10,6 +10,8 @@ Please estimate the amount of hours you need and provide your hourly rate.
 
 ## structure
 
+Please base your design (color scheme, hero element background) on the site you can see at https://box.zerofeerouting.com/
+
 We kindly ask you to design our homepage, consisting of
 
 * header  
