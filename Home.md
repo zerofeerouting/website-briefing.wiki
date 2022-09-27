@@ -8,6 +8,12 @@ If you want to deliver completed HTML/CSS you can offer this too.
 
 Please estimate the amount of hours you need and provide your hourly rate.
 
+## logo/colors
+
+As logo I will continue using the `0` in the `IBM Plex Mono` font (see https://box.zerofeerouting.com/).
+
+The color scheme can be derived with a color picker from the background image (https://box.zerofeerouting.com/images/bg-zerofeerouting.jpg).
+
 ## structure
 
 Please base your design (color scheme, hero element background) on the site you can see at https://box.zerofeerouting.com/
